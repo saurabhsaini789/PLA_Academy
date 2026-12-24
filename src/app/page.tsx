@@ -27,7 +27,7 @@ export default function Home() {
           <div className="founder-grid">
             <div className="founder-image-wrapper">
               <Image
-                src="/saini-academy/images/Thought Leader Portrait - 1.png"
+                src="/PLA_Academy/images/Thought Leader Portrait - 1.png"
                 alt="Saurabh Saini"
                 layout="fill"
                 objectFit="cover"

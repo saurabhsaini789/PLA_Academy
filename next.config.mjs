@@ -1,7 +1,7 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
     output: 'export',
-    basePath: '/saini-academy',
+    basePath: '/PLA_Academy',
     images: {
         unoptimized: true,
     },
