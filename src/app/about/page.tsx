@@ -1,7 +1,14 @@
 import Image from 'next/image';
 import Link from 'next/link';
+import { contactHref, pageMetadata } from '@/lib/site';
 import './page.css';
 import { PhilosophyIcon, GlobalIcon } from '@/components/Icons';
+
+export const metadata = pageMetadata(
+    'About Saurabh Saini | PLA Academy',
+    'The journey of Saurabh Saini, from teaching in India to instructional design in Canada and Performance and Learning Academy.',
+    '/about',
+);
 
 export default function About() {
     return (
@@ -27,7 +34,7 @@ export default function About() {
                                 My professional journey has taken me from the vibrant corporate hubs of India to the dynamic business environments of Canada. This international exposure has shaped my global perspective on learning, leadership, and performance psychology.
                             </p>
                             <p>
-                                I believe that real growth doesn't come from passive theory. It comes from behavioral shifts, actionable strategies, and measurable results. That is the philosophy behind Saini Performance & Learning Academy.
+                                I believe that real growth doesn&apos;t come from passive theory. It comes from behavioral shifts, actionable strategies, and measurable results. That is the philosophy behind Performance and Learning Academy.
                             </p>
                         </div>
                         <div className="journey-images">
@@ -105,7 +112,7 @@ export default function About() {
                                         className="timeline-image"
                                     />
                                     <p className="mt-2 mb-2">
-                                        In January 2022, I moved to Canada and started my E-Learning Design and Training Development program. To gain real-world exposure, I worked in diverse environments including Ashley Furniture HomeStore (sales/customer experience) and FCA (manufacturing/operations).
+                                        In January 2022, I moved to Canada and started my E-Learning Design and Training Development program. To gain real-world exposure, I worked in diverse environments including Ashley Furniture HomeStore (sales/customer experience) and FCA (manufacturing/<wbr />operations).
                                     </p>
                                     <p className="mb-2 font-medium italic text-muted">
                                         This phase transformed my perspective from teaching to business performance and results.
@@ -138,18 +145,30 @@ export default function About() {
                         <div className="timeline-item">
                             <div className="timeline-dot"></div>
                             <div className="timeline-content">
-                                <span className="timeline-date">2024 &ndash; Present</span>
+                                <span className="timeline-date">2024 &ndash; September 2026</span>
                                 <h3 className="heading-sm mb-1">Performance & Process Excellence</h3>
                                 <div className="timeline-card">
                                     <p className="mt-2 mb-2">
-                                        Promoted to expand my responsibilities across Instructional Design and Process Analysis. I now spearhead performance improvement initiatives, business process optimization, and data-driven learning tied to strict corporate outcomes.
+                                        I was promoted, and my responsibilities expanded across Instructional Design and Process Analysis. I spearheaded performance improvement initiatives, business process optimization, and data-driven learning tied to strict corporate outcomes.
                                     </p>
                                     <p className="mb-2 font-medium italic" style={{ color: 'var(--color-primary)' }}>
-                                        Learning alone does not create results. Performance, systems, and behavior change do.
+                                        I saw that learning alone did not create results. Performance, systems, and behavior change did.
                                     </p>
                                     <div className="callout callout-skills">
-                                        <strong>Current Focus:</strong> Sales and operational excellence, measurable business impact, human performance architecture.
+                                        <strong>Focus:</strong> Sales and operational excellence, measurable business impact, human performance architecture.
                                     </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        {/* September 2026 item */}
+                        <div className="timeline-item reverse">
+                            <div className="timeline-dot"></div>
+                            <div className="timeline-content">
+                                <span className="timeline-date">September 2026 onwards</span>
+                                <h3 className="heading-sm mb-1">Building the Academy</h3>
+                                <div className="timeline-card">
+                                    <p>I returned to India and started building Performance and Learning Academy.</p>
                                 </div>
                             </div>
                         </div>
@@ -168,7 +187,7 @@ export default function About() {
                             It is about performance, adaptability, and measurable growth.
                         </p>
                         <p className="text-muted">
-                            Over the next few years, my focus is to build the Performance & Learning Academy into a global platform that helps organizations and professionals move beyond traditional training and create real performance outcomes.
+                            Over the next few years, my focus is to build Performance and Learning Academy into a global platform that helps organizations and professionals move beyond traditional training and create real performance outcomes.
                         </p>
                     </div>
 
@@ -205,7 +224,7 @@ export default function About() {
                             India has immense talent and potential. With the right performance mindset, individuals and organizations can compete globally.
                         </p>
                         <div className="vision-highlight mt-3">
-                            The Performance & Learning Academy is built to bridge the gap between learning and real-world impact.
+                            Performance and Learning Academy is built to bridge the gap between learning and real-world impact.
                         </div>
                     </div>
                 </div>
@@ -226,7 +245,7 @@ export default function About() {
                             </div>
                             <h3>Performance Consulting Philosophy</h3>
                             <p>
-                                Organizations don't just need training; they need behavioral change. My approach integrates instructional design with performance consulting to solve real business problems—whether it's improving sales enablement, handling conflict, or elevating the customer experience.
+                                Organizations don&apos;t just need training; they need behavioral change. My approach integrates instructional design with performance consulting to solve real business problems—whether it&apos;s improving sales enablement, handling conflict, or elevating the customer experience.
                             </p>
                         </div>
 
@@ -259,7 +278,7 @@ export default function About() {
                         </div>
                     </div>
                     <div className="mt-3">
-                        <Link href="/contact" className="btn btn-primary">Book Saurabh for Speaking</Link>
+                        <Link href={contactHref('speaking')} className="btn btn-primary">Book Saurabh for Speaking</Link>
                     </div>
                 </div>
             </section>

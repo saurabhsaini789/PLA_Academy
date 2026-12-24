@@ -113,7 +113,6 @@
     }
 
     .journey-images {
-        height: 400px;
         margin-top: 2rem;
     }
 
@@ -241,12 +240,12 @@
 /* Responsive Timeline */
 @media screen and (max-width: 768px) {
     .timeline::after {
-        left: 31px;
+        left: 11px;
     }
 
     .timeline-item {
         width: 100%;
-        padding-left: 70px;
+        padding-left: 40px;
         padding-right: 0;
         text-align: left !important;
     }
@@ -257,8 +256,13 @@
 
     .timeline-dot,
     .timeline-item.reverse .timeline-dot {
-        left: 21px;
+        left: 1px;
         right: auto;
+    }
+
+    .timeline-card {
+        padding: 1.25rem;
+        overflow-wrap: break-word;
     }
 }
 

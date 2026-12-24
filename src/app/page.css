@@ -1,7 +1,7 @@
 /* Hero Section */
 .hero {
     position: relative;
-    min-height: 85vh;
+    min-height: 70vh;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -21,22 +21,11 @@
 
 .hero-title {
     color: var(--color-background);
-    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    font-size: clamp(2.25rem, 4.5vw, 3.25rem);
     margin-bottom: 1.5rem;
     line-height: 1.1;
     font-weight: 700;
     letter-spacing: -0.02em;
-}
-
-.hero-subtitle {
-    font-size: clamp(1.1rem, 2vw, 1.25rem);
-    margin-bottom: 2.5rem;
-    color: #e2e8f0;
-    font-weight: 300;
-    line-height: 1.7;
-    max-width: 700px;
-    margin-left: auto;
-    margin-right: auto;
 }
 
 .hero-actions {
@@ -48,51 +37,11 @@
 /* Animations Removed */
 
 /* Utilities Specific to Home */
-.section-header {
-    margin-bottom: 3.5rem;
-}
-
 .section-subtitle {
     color: var(--color-text-muted);
     font-size: 1.125rem;
     max-width: 600px;
     margin: 0.5rem auto 0;
-}
-
-.mt-2 {
-    margin-top: 2rem;
-}
-
-.mb-2 {
-    margin-bottom: 2rem;
-}
-
-.mb-3 {
-    margin-bottom: 3rem;
-}
-
-.mx-auto {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-.max-w-md {
-    max-width: 800px;
-}
-
-.flex-center {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.gap-2 {
-    gap: 1rem;
-}
-
-.text-lg {
-    font-size: 1.25rem;
-    color: #e2e8f0;
 }
 
 /* Founder Section */
@@ -124,35 +73,6 @@
     color: var(--color-text-muted);
     margin-bottom: 1.5rem;
     font-size: 1.05rem;
-}
-
-.founder-stats {
-    display: flex;
-    gap: 3rem;
-    margin: 2.5rem 0;
-    padding-top: 2.5rem;
-    border-top: 1px solid var(--color-border);
-}
-
-.stat-item {
-    display: flex;
-    flex-direction: column;
-}
-
-.stat-number {
-    font-size: 2.5rem;
-    font-weight: 700;
-    font-family: var(--font-heading);
-    line-height: 1;
-    margin-bottom: 0.5rem;
-}
-
-.stat-label {
-    font-size: 0.875rem;
-    color: var(--color-text-muted);
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    font-weight: 500;
 }
 
 /* Programs Card */
@@ -229,49 +149,6 @@
     line-height: 1.7;
 }
 
-/* Testimonials */
-.testimonial-card {
-    background-color: var(--color-surface);
-    padding: 3rem;
-    border-radius: var(--radius-lg);
-    position: relative;
-}
-
-.testimonial-card::before {
-    content: '"';
-    position: absolute;
-    top: 1rem;
-    left: 1.5rem;
-    font-family: var(--font-heading);
-    font-size: 4rem;
-    color: var(--color-border);
-    line-height: 1;
-}
-
-.testimonial-quote {
-    font-size: 1.125rem;
-    font-style: italic;
-    margin-bottom: 2rem;
-    position: relative;
-    z-index: 1;
-}
-
-.testimonial-author {
-    display: flex;
-    flex-direction: column;
-}
-
-.testimonial-author strong {
-    font-family: var(--font-heading);
-    font-size: 1.125rem;
-    color: var(--color-primary);
-}
-
-.testimonial-author span {
-    font-size: 0.875rem;
-    color: var(--color-text-muted);
-}
-
 /* Vision Short Section */
 .vision-short-section {
     background: linear-gradient(135deg, rgba(10, 25, 47, 0.05) 0%, rgba(212, 175, 55, 0.05) 100%);
@@ -322,13 +199,9 @@
     }
 
     .founder-image-wrapper {
+        width: 100%;
         max-width: 400px;
         margin: 0 auto;
-    }
-
-    .founder-stats {
-        flex-wrap: wrap;
-        gap: 2rem;
     }
 }
 

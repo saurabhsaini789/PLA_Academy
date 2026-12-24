@@ -1,24 +1,20 @@
 import type { Metadata } from 'next';
 import './globals.css';
+import { SITE_URL, pageMetadata } from '@/lib/site';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
-  title: 'Performance and Learning Academy | Corporate Consulting & Career Programs',
-  description: 'Performance and Learning Academy helps professionals and organizations unlock their true potential through bespoke corporate consulting, career programs, and performance training. Led by Saurabh Saini, Corporate Performance Consultant.',
+  ...pageMetadata(
+    'Performance and Learning Academy',
+    'Communication, interview and career skills, plus training and learning design. Yamunanagar and online.',
+  ),
+  metadataBase: new URL(SITE_URL),
   keywords: 'corporate performance, instructional design, career coaching, leadership development, sales enablement, Saurabh Saini, professional training',
-  openGraph: {
-    title: 'Performance and Learning Academy',
-    description: 'Elevate your professional and organizational performance with expert consulting and training.',
-    url: 'https://sainiacademy.com',
-    siteName: 'Performance and Learning Academy',
-    locale: 'en_US',
-    type: 'website',
-  },
   robots: {
     index: true,
     follow: true,
-  }
+  },
 };
 
 export default function RootLayout({

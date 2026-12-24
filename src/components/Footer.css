@@ -32,8 +32,7 @@
     margin-top: 1.5rem;
 }
 
-.social-link,
-.social-link-btn {
+.social-link {
     color: var(--color-background);
     text-decoration: none;
     font-size: 0.938rem;
@@ -46,8 +45,7 @@
     font-family: inherit;
 }
 
-.social-link:hover,
-.social-link-btn:hover {
+.social-link:hover {
     opacity: 1;
     color: var(--color-accent);
 }
@@ -85,6 +83,7 @@
 }
 
 .subscribe-input {
+    min-width: 0;
     flex-grow: 1;
     padding: 0.75rem 1rem;
     border-radius: var(--radius-md);
@@ -105,6 +104,12 @@
     color: var(--color-primary);
     border-radius: var(--radius-md);
     font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.subscribe-error {
+    margin-top: 0.75rem;
+    color: #fca5a5;
     font-size: 0.875rem;
 }
 

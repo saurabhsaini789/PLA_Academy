@@ -1,6 +1,12 @@
 import Link from 'next/link';
-import TransformationStories from '@/components/TransformationStories';
+import { contactHref, pageMetadata } from '@/lib/site';
 import './page.css';
+
+export const metadata = pageMetadata(
+    'Programs | PLA Academy',
+    'Career programs, corporate skills and performance training, from interview preparation to conflict management and leadership.',
+    '/programs',
+);
 
 export default function Programs() {
     return (
@@ -49,7 +55,7 @@ export default function Programs() {
                         <div className="list-card">
                             <h3>Career Growth</h3>
                             <p>Strategic mapping for promotions, lateral moves, and continuous professional development.</p>
-                            <Link href="/contact" className="text-link">Enquire Now &rarr;</Link>
+                            <Link href={contactHref('career')} className="text-link">Enquire Now &rarr;</Link>
                         </div>
                     </div>
                 </div>
@@ -82,7 +88,7 @@ export default function Programs() {
                         <div className="list-card">
                             <h3>Sales and Negotiation</h3>
                             <p>Persuasion frameworks to close high-ticket deals without compromising on value.</p>
-                            <Link href="/contact" className="text-link">Enquire Now &rarr;</Link>
+                            <Link href={contactHref('corporate-skills')} className="text-link">Enquire Now &rarr;</Link>
                         </div>
                     </div>
                 </div>
@@ -115,15 +121,12 @@ export default function Programs() {
                             <div className="card-content">
                                 <h3>Leadership Development</h3>
                                 <p>Influence without authority, team motivation mechanics, and strategic decision-making for current and future leaders.</p>
-                                <Link href="/contact" className="btn btn-primary mt-2">Book Training</Link>
+                                <Link href={contactHref('performance')} className="btn btn-primary mt-2">Book Training</Link>
                             </div>
                         </div>
                     </div>
                 </div>
             </section>
-
-            {/* Transformation Stories Section */}
-            <TransformationStories />
 
             {/* Custom Consulting CTA */}
             <section className="section bg-dark text-center">

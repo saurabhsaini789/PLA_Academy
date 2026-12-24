@@ -72,27 +72,8 @@
 
 .social-links {
     display: flex;
+    flex-wrap: wrap;
     gap: 1rem;
-}
-
-.social-btn {
-    width: 40px;
-    height: 40px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background-color: var(--color-primary);
-    color: var(--color-background);
-    border-radius: 50%;
-    text-decoration: none;
-    font-weight: bold;
-    font-family: var(--font-heading);
-    transition: transform var(--transition-fast), background-color var(--transition-fast);
-}
-
-.social-btn:hover {
-    transform: translateY(-1px);
-    background-color: var(--color-primary-light);
 }
 
 /* Form Styles */
@@ -140,6 +121,21 @@
 
 .form-group {
     margin-bottom: 1.5rem;
+}
+
+.form-error {
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    border: 1px solid #b91c1c;
+    border-radius: var(--radius-md);
+    background-color: #fef2f2;
+    color: #991b1b;
+}
+
+.form-group.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
 }
 
 .form-control {

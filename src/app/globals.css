@@ -158,6 +158,88 @@ button {
   font-weight: 600;
 }
 
+/* Shared utilities */
+.mt-2 {
+  margin-top: 2rem;
+}
+
+.mb-2 {
+  margin-bottom: 2rem;
+}
+
+.mb-3 {
+  margin-bottom: 3rem;
+}
+
+.mt-3 {
+  margin-top: 2.5rem;
+}
+
+.mt-4 {
+  margin-top: 3rem;
+}
+
+.mb-4 {
+  margin-bottom: 3rem;
+}
+
+.section-header {
+  margin-bottom: 3.5rem;
+}
+
+.mx-auto {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.max-w-md {
+  max-width: 800px;
+}
+
+.gap-2 {
+  gap: 1rem;
+}
+
+.text-lg {
+  font-size: 1.25rem;
+}
+
+.hero-subtitle {
+  font-size: clamp(1.1rem, 2vw, 1.25rem);
+  margin: 0 auto 2.5rem;
+  color: #e2e8f0;
+  font-weight: 300;
+  line-height: 1.7;
+  max-width: 700px;
+}
+
+.inline-link {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.legal-page {
+  max-width: 800px;
+}
+
+.legal-page ul {
+  padding-left: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.legal-page li {
+  margin-bottom: 0.5rem;
+}
+
+section[id] {
+  scroll-margin-top: 170px;
+}
+
+#contact-form {
+  scroll-margin-top: 100px;
+}
+
 /* Buttons */
 .btn {
   display: inline-flex;
@@ -186,6 +268,28 @@ button {
   color: var(--color-background);
   transform: translateY(-1px);
   box-shadow: var(--shadow-sm);
+}
+
+/* Gold on dark sections, where a navy button would disappear */
+.hero .btn-primary,
+.bg-dark .btn-primary,
+.section-bg-dark .btn-primary,
+.consulting-box .btn-primary {
+  background-color: var(--color-accent);
+  color: var(--color-primary);
+}
+
+.hero .btn-primary:hover,
+.bg-dark .btn-primary:hover,
+.section-bg-dark .btn-primary:hover,
+.consulting-box .btn-primary:hover {
+  background-color: var(--color-accent-hover);
+  color: var(--color-primary);
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
 }
 
 .btn-secondary {
@@ -258,7 +362,6 @@ button {
 .hover-card,
 .program-card,
 .course-card,
-.blog-card,
 .service-card,
 .list-card {
   transition: transform var(--transition-normal), box-shadow var(--transition-normal), border-color var(--transition-normal);
@@ -267,7 +370,6 @@ button {
 .hover-card:hover,
 .program-card:hover,
 .course-card:hover,
-.blog-card:hover,
 .service-card:hover,
 .list-card:hover {
   transform: translateY(-3px);
@@ -287,5 +389,23 @@ button {
 
   .heading-md {
     font-size: 1.75rem;
+  }
+}
+/* Long headings on phones */
+@media (max-width: 480px) {
+  .heading-lg {
+    font-size: 1.9rem;
+  }
+
+  .grid .course-card,
+  .grid .list-card,
+  .grid .vision-card {
+    padding: 2rem 1.5rem;
+  }
+
+  .grid .course-card .course-title,
+  .grid .list-card h3,
+  .grid .vision-card .heading-sm {
+    font-size: 1.35rem;
   }
 }

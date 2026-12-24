@@ -2,7 +2,15 @@ import Link from 'next/link';
 import './page.css';
 import Image from 'next/image';
 
+import BookingLink from '@/components/BookingLink';
+import { pageMetadata } from '@/lib/site';
 import { CareerIcon, CorporateIcon, PerformanceIcon } from '@/components/Icons';
+
+export const metadata = pageMetadata(
+  'Performance and Learning Academy | Communication, Interview and Career Skills',
+  'Communication, interview and career skills, plus training and learning design, with Saurabh Saini. Yamunanagar and online.',
+  '/',
+);
 
 export default function Home() {
   return (
@@ -10,13 +18,13 @@ export default function Home() {
       {/* Hero Section */}
       <section className="hero">
         <div className="container hero-content">
-          <h1 className="hero-title">Helping Professionals and Organizations Perform at Their Best</h1>
+          <h1 className="hero-title">Helping You Perform Better at Work</h1>
           <p className="hero-subtitle">
-            We provide corporate consulting, career programs, and performance training designed to build real-world skills and measurable results.
+            Communication, interview and career skills, plus training and learning design. Yamunanagar and online.
           </p>
           <div className="hero-actions">
-            <Link href="/consulting" className="btn btn-primary">Book a Consultation</Link>
-            <Link href="/programs" className="btn btn-secondary" style={{ borderColor: 'var(--color-background)', color: 'var(--color-background)' }}>Explore Programs</Link>
+            <BookingLink>Book a 30-Minute Call</BookingLink>
+            <Link href="/programs" className="btn btn-outline-light">Explore Programs</Link>
           </div>
         </div>
       </section>
@@ -43,20 +51,6 @@ export default function Home() {
               <p>
                 As an instructional designer and expert in learning, performance, and business skills, his mission is to drive tangible growth for both individuals and enterprises.
               </p>
-              <div className="founder-stats">
-                <div className="stat-item">
-                  <span className="stat-number text-accent">10+</span>
-                  <span className="stat-label">Years Experience</span>
-                </div>
-                <div className="stat-item">
-                  <span className="stat-number text-accent">50+</span>
-                  <span className="stat-label">Corporate Clients</span>
-                </div>
-                <div className="stat-item">
-                  <span className="stat-number text-accent">5k+</span>
-                  <span className="stat-label">Professionals Trained</span>
-                </div>
-              </div>
               <Link href="/about" className="btn btn-primary mt-2">Read Full Journey</Link>
             </div>
           </div>
@@ -120,34 +114,7 @@ export default function Home() {
               <p>
                 Our bespoke consulting services range from learning strategy and sales enablement to leadership development. We embed in your organization to engineer performance improvements that impact the bottom line.
               </p>
-              <Link href="/consulting" className="btn btn-primary">Book a Discovery Call</Link>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Testimonials / Success Stories */}
-      <section className="section testimonials-section">
-        <div className="container">
-          <div className="text-center section-header">
-            <h2 className="heading-md">Student & Corporate Success</h2>
-            <p className="section-subtitle">Real results from professionals who have transformed their careers.</p>
-          </div>
-
-          <div className="grid grid-2">
-            <div className="testimonial-card">
-              <div className="testimonial-quote">"The leadership development program fundamentally changed how our management team handles conflict and drives results."</div>
-              <div className="testimonial-author">
-                <strong>Sarah Jenkins</strong>
-                <span>VP Operations, TechGlobal Ltd</span>
-              </div>
-            </div>
-            <div className="testimonial-card">
-              <div className="testimonial-quote">"Saurabh's interview preparation and career growth strategies helped me secure a senior role that I never thought possible so early in my career."</div>
-              <div className="testimonial-author">
-                <strong>Ankit Verma</strong>
-                <span>Senior Analyst</span>
-              </div>
+              <BookingLink>Book a Discovery Call</BookingLink>
             </div>
           </div>
         </div>
@@ -161,7 +128,7 @@ export default function Home() {
               <h2 className="heading-md mb-2">The Future of Performance & Learning</h2>
               <p className="vision-lead mb-2">The future of learning is performance-driven.</p>
               <p className="mb-2">
-                Performance & Learning Academy is building a global platform focused on measurable growth, behavior change, and real business outcomes.
+                Performance and Learning Academy is building a global platform focused on measurable growth, behavior change, and real business outcomes.
               </p>
               <p className="mb-3">
                 We partner with organizations and professionals to move beyond training and create lasting performance transformation.

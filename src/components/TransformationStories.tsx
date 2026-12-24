@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import BookingLink from './BookingLink';
 import './TransformationStories.css';
 
 export default function TransformationStories() {
@@ -90,7 +90,7 @@ export default function TransformationStories() {
 
                 <div className="text-center mt-5">
                     <h3 className="heading-sm mb-2 text-primary">Let&apos;s Create Performance Transformation in Your Organization</h3>
-                    <Link href="/contact" className="btn btn-primary btn-lg">Book a Consultation</Link>
+                    <BookingLink className="btn btn-primary btn-lg">Book a Consultation</BookingLink>
                 </div>
             </div>
         </section>

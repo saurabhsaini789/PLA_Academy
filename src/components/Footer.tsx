@@ -2,32 +2,26 @@
 
 import Link from 'next/link';
 import { useState } from 'react';
+import { submitToFormspree } from '@/lib/formspree';
+import { INSTAGRAM_URL, LINKEDIN_URL } from '@/lib/site';
 import './Footer.css';
-
-import ComingSoonModal from './ComingSoonModal';
 
 export default function Footer() {
     const currentYear = new Date().getFullYear();
     const [email, setEmail] = useState('');
     const [isSubscribed, setIsSubscribed] = useState(false);
-    const [isModalOpen, setIsModalOpen] = useState(false);
+    const [hasError, setHasError] = useState(false);
 
     const handleSubscribe = async (e: React.FormEvent) => {
         e.preventDefault();
         if (email) {
-            try {
-                const response = await fetch('https://formspree.io/f/mvzbnppy', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-                    body: JSON.stringify({ email, inquiry: 'Newsletter Subscription' })
-                });
-                if (response.ok) {
-                    setIsSubscribed(true);
-                    setEmail('');
-                    setTimeout(() => setIsSubscribed(false), 5000);
-                }
-            } catch (error) {
-                console.error('Submission error:', error);
+            setHasError(false);
+            if (await submitToFormspree({ email, inquiry: 'Newsletter Subscription' })) {
+                setIsSubscribed(true);
+                setEmail('');
+                setTimeout(() => setIsSubscribed(false), 5000);
+            } else {
+                setHasError(true);
             }
         }
     };
@@ -40,12 +34,11 @@ export default function Footer() {
                     <div className="footer-section">
                         <h3 className="footer-brand">Performance and Learning Academy</h3>
                         <p className="footer-desc">
-                            Helping Professionals and Organizations Perform at Their Best. We provide corporate consulting, career programs, and performance training designed to build real-world skills and measurable results.
+                            Helping you perform better at work. Communication, interview and career skills, plus training and learning design. Yamunanagar and online.
                         </p>
                         <div className="footer-social">
-                            <a href="https://www.linkedin.com/in/iamsaurabhsaini/" target="_blank" rel="noopener noreferrer" className="social-link-btn" style={{ textDecoration: 'none', display: 'inline-block', border: 'none', background: 'none', padding: 0, font: 'inherit', cursor: 'pointer' }}>LinkedIn</a>
-                            <button onClick={() => setIsModalOpen(true)} className="social-link-btn">𝕏</button>
-                            <button onClick={() => setIsModalOpen(true)} className="social-link-btn">YouTube</button>
+                            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer" className="social-link">LinkedIn</a>
+                            <a href={INSTAGRAM_URL} target="_blank" rel="noopener noreferrer" className="social-link">Instagram</a>
                         </div>
                     </div>
 
@@ -57,7 +50,6 @@ export default function Footer() {
                             <li><Link href="/programs">Our Programs</Link></li>
                             <li><Link href="/consulting">Corporate Consulting</Link></li>
                             <li><Link href="/courses">Online Courses</Link></li>
-                            <li><Link href="/insights">Insights & Blog</Link></li>
                             <li><Link href="/contact">Contact</Link></li>
                         </ul>
                     </div>
@@ -75,6 +67,7 @@ export default function Footer() {
                                 <input
                                     type="email"
                                     placeholder="Your email address"
+                                    aria-label="Your email address"
                                     className="subscribe-input"
                                     value={email}
                                     onChange={(e) => setEmail(e.target.value)}
@@ -83,6 +76,7 @@ export default function Footer() {
                                 <button type="submit" className="subscribe-btn">Join</button>
                             </form>
                         )}
+                        {hasError && <p className="subscribe-error" role="alert">Sorry, your sign-up did not go through. Please try again.</p>}
                         <div className="footer-cta mt-2">
                             <Link href="/contact" className="btn btn-outline-light">Get in Touch</Link>
                         </div>
@@ -98,7 +92,6 @@ export default function Footer() {
                     </div>
                 </div>
             </div>
-            <ComingSoonModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
         </footer>
     );
 }

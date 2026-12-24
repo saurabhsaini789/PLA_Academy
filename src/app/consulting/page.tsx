@@ -1,6 +1,12 @@
-import Link from 'next/link';
-import TransformationStories from '@/components/TransformationStories';
+import BookingLink from '@/components/BookingLink';
+import { pageMetadata } from '@/lib/site';
 import './page.css';
+
+export const metadata = pageMetadata(
+    'Corporate Consulting | PLA Academy',
+    'Consulting in learning strategy, sales enablement, customer experience, leadership development and performance improvement.',
+    '/consulting',
+);
 
 export default function Consulting() {
     return (
@@ -28,8 +34,8 @@ export default function Consulting() {
                     <div className="impact-grid mb-4">
                         <div className="impact-card">
                             <div className="impact-icon mb-2">📈</div>
-                            <h3 className="impact-title mb-1">Hundreds Impacted</h3>
-                            <p className="impact-desc">Designed and supported learning initiatives impacting hundreds of frontline and sales professionals.</p>
+                            <h3 className="impact-title mb-1">Frontline & Sales Learning</h3>
+                            <p className="impact-desc">Designed and supported learning initiatives for frontline and sales professionals.</p>
                         </div>
                         <div className="impact-card">
                             <div className="impact-icon mb-2">💡</div>
@@ -81,19 +87,16 @@ export default function Consulting() {
                     </div>
 
                     <div className="text-center mt-4 pt-3">
-                        <Link href="/contact" className="btn btn-primary btn-lg">Book a Performance Consultation</Link>
+                        <BookingLink className="btn btn-primary btn-lg">Book a Performance Consultation</BookingLink>
                     </div>
                 </div>
             </section>
-
-            {/* Transformation Stories Section */}
-            <TransformationStories />
 
             <section className="section">
                 <div className="container">
                     <div className="text-center section-header">
                         <h2 className="heading-md">Our Consulting Services</h2>
-                        <p className="section-subtitle">We don't just advise; we embed within your workflows to architect solutions that stick.</p>
+                        <p className="section-subtitle">We don&apos;t just advise; we embed within your workflows to architect solutions that stick.</p>
                     </div>
 
                     <div className="services-grid">
@@ -112,7 +115,7 @@ export default function Consulting() {
                         <div className="service-card">
                             <div className="service-number">03</div>
                             <h3 className="service-title">Customer Experience</h3>
-                            <p>Mapping and refining the customer journey to ensure every touchpoint reflects your brand's premium value proposition.</p>
+                            <p>Mapping and refining the customer journey to ensure every touchpoint reflects your brand&apos;s premium value proposition.</p>
                         </div>
 
                         <div className="service-card">
@@ -132,9 +135,9 @@ export default function Consulting() {
 
             <section className="section bg-dark text-center">
                 <div className="container max-w-md mx-auto">
-                    <h2 className="heading-md mb-2 text-white">Let's Discuss Your Organization's Needs</h2>
+                    <h2 className="heading-md mb-2 text-white">Let&apos;s Discuss Your Organization&apos;s Needs</h2>
                     <p className="mb-3 text-lg">Every corporate challenge is unique. Book a discovery call to explore how our consulting frameworks can be customized for your specific context.</p>
-                    <Link href="/contact" className="btn btn-primary btn-lg">Book a Discovery Call</Link>
+                    <BookingLink className="btn btn-primary btn-lg">Book a Discovery Call</BookingLink>
                 </div>
             </section>
         </>
